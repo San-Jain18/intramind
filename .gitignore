@@ -1,0 +1,9 @@
+data/
+vector_db/
+models/
+eval/
+intramind/
+venv/
+__pycache__/
+check.py
+make_csv.py
